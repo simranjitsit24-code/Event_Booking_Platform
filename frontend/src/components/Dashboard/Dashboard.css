@@ -1,0 +1,519 @@
+/* Dashboard Container */
+.dashboard-container {
+  padding: 20px 0;
+}
+
+.dashboard-header {
+  margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+  font-size: 32px;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.dashboard-header p {
+  color: #888;
+  font-size: 16px;
+}
+
+/* Loading State */
+.dashboard-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+}
+
+.loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #2a2a4a;
+  border-top-color: #6c5ce7;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Dashboard Grid */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 24px;
+}
+
+/* Profile Card */
+.profile-card {
+  background: #1a1a2e;
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid #2a2a4a;
+  text-align: center;
+}
+
+.profile-avatar img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #6c5ce7;
+  margin-bottom: 12px;
+}
+
+.profile-card h3 {
+  color: #fff;
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.profile-email {
+  color: #888;
+  font-size: 14px;
+}
+
+.profile-role {
+  color: #6c5ce7;
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: capitalize;
+  margin-top: 4px;
+}
+
+.profile-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.profile-actions button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  transition: all 0.3s;
+}
+
+.edit-profile-btn {
+  background: #6c5ce7;
+  color: #fff;
+}
+
+.edit-profile-btn:hover {
+  background: #5a4bd1;
+  transform: translateY(-2px);
+}
+
+.logout-btn {
+  background: #ff6b6b;
+  color: #fff;
+}
+
+.logout-btn:hover {
+  background: #e55a5a;
+  transform: translateY(-2px);
+}
+
+/* Stats Grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  background: #1a1a2e;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border: 1px solid #2a2a4a;
+  transition: all 0.3s;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(108, 92, 231, 0.1);
+}
+
+.stat-icon {
+  width: 48px;
+  height: 48px;
+  background: #2a2a4a;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: #6c5ce7;
+}
+
+.stat-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-number {
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.stat-label {
+  color: #888;
+  font-size: 14px;
+}
+
+/* Dashboard Cards */
+.dashboard-card {
+  background: #1a1a2e;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #2a2a4a;
+}
+
+.dashboard-card .card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.dashboard-card .card-header h3 {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.view-all-link {
+  color: #6c5ce7;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.view-all-link:hover {
+  color: #5a4bd1;
+}
+
+.no-data {
+  color: #888;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Recent Bookings */
+.recent-bookings {
+  grid-column: 1 / -1;
+}
+
+.booking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.booking-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #2a2a4a;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.booking-item:hover {
+  background: #3a3a5a;
+}
+
+.booking-item-info h4 {
+  color: #fff;
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+.booking-item-info p {
+  color: #888;
+  font-size: 12px;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-pending {
+  background: #ffa94d;
+  color: #2d2d2d;
+}
+
+.status-confirmed {
+  background: #51cf66;
+  color: #fff;
+}
+
+.status-cancelled {
+  background: #ff6b6b;
+  color: #fff;
+}
+
+.status-completed {
+  background: #6c5ce7;
+  color: #fff;
+}
+
+/* Quick Actions */
+.quick-actions {
+  grid-column: 1 / -1;
+}
+
+.actions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px;
+  background: #2a2a4a;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.action-btn:hover {
+  background: #3a3a5a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.action-btn svg {
+  font-size: 18px;
+}
+
+/* Admin Dashboard */
+.admin-dashboard .admin-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.admin-card {
+  background: #1a1a2e;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #2a2a4a;
+}
+
+.admin-card .card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.admin-card .card-header h3 {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.add-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  background: #6c5ce7;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.add-btn:hover {
+  background: #5a4bd1;
+  transform: translateY(-2px);
+}
+
+/* Admin Table */
+.admin-table {
+  overflow-x: auto;
+}
+
+.admin-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th {
+  text-align: left;
+  padding: 10px 12px;
+  color: #888;
+  font-weight: 500;
+  font-size: 13px;
+  border-bottom: 1px solid #2a2a4a;
+}
+
+.admin-table td {
+  padding: 10px 12px;
+  color: #ddd;
+  font-size: 14px;
+  border-bottom: 1px solid #2a2a4a;
+}
+
+.admin-table tr:hover td {
+  background: #2a2a4a;
+}
+
+.admin-table .action-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.admin-table .action-btn {
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.admin-table .action-btn.edit {
+  color: #6c5ce7;
+}
+
+.admin-table .action-btn.edit:hover {
+  background: #2a2a4a;
+}
+
+.admin-table .action-btn.delete {
+  color: #ff6b6b;
+}
+
+.admin-table .action-btn.delete:hover {
+  background: #2a1a1a;
+}
+
+.admin-table .action-btn.view {
+  color: #51cf66;
+}
+
+.admin-table .action-btn.view:hover {
+  background: #1a2a1a;
+}
+
+/* Admin Stats */
+.admin-stat .stat-icon {
+  background: #2a2a4a;
+  color: #6c5ce7;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .admin-dashboard .admin-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .actions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-header h1 {
+    font-size: 24px;
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  .actions-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .profile-actions {
+    flex-direction: column;
+  }
+  
+  .admin-table {
+    font-size: 13px;
+  }
+  
+  .admin-table th,
+  .admin-table td {
+    padding: 8px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .stat-card {
+    padding: 16px;
+  }
+  
+  .stat-number {
+    font-size: 20px;
+  }
+  
+  .profile-avatar img {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .profile-card h3 {
+    font-size: 18px;
+  }
+  
+  .admin-table {
+    font-size: 12px;
+  }
+  
+  .admin-table th,
+  .admin-table td {
+    padding: 6px 8px;
+  }
+}
