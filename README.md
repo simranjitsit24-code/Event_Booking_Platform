@@ -3,7 +3,7 @@
 A full-stack web application where users can discover, book, and manage events. Built with the MERN stack (MongoDB, Express.js, React, Node.js).
 
 ## Intern ID
-INTERN ID = CT-3766
+INTERN ID = CITS5354
 
 ## 🌟 Live Demo
 
